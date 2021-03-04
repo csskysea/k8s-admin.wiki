@@ -15,4 +15,4 @@ Reference:
 ### ResourceQuota
 与LimitRange不同的是ResourceQuota限制级别是namespace, 也就是说限制了某个namespace下所有pod的资源(cpu,memory) 请求总额和限制总额.
 ### Node Allocatable
-主要为保留资源使用(例如system 资源，kube 资源),与kubelet 资源保留参数类似。
+主要为保留资源使用(例如system 资源，kube 资源),设定特定的kubelet flag来实现。
