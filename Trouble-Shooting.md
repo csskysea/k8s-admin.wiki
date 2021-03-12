@@ -6,6 +6,8 @@
 kubectl get pod -o go-template='{{range.status.containerStatuses}}{{"Container Name: "}}{{.name}}{{"\r\nLastState: "}}{{.lastState}}{{end}}'  simmemleak-hra99
 ```
 
+
+*** 
 ### docker 容器日志过大
 
 临时的处理办法是先清空日志， cat /dev/null > /var/lib/docker/containers/*/*.log 
