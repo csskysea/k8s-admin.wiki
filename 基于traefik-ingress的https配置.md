@@ -38,7 +38,7 @@ HIS ELB 设定
 具体创建方法参考 Kubernetes 集群生成tls 证书
 
 制作Traefik ingress 配置文件并生成configmap 对象
-
+```
 /config/traefik-conf-https.toml
 defaultEntryPoints = ["http","https"]
 [entryPoints]
@@ -53,6 +53,8 @@ defaultEntryPoints = ["http","https"]
       [[entryPoints.https.tls.certificates]]
       certFile = "/cert/alpha-api.hisias.inhuawei.com.crt"
       keyFile = "/cert/alpha-api.hisias.inhuawei.com.key"
+
+```
 kubectl create configmap traefik-conf-https --from-file=/config/traefik-conf-https.toml -n kube-system
 
 
