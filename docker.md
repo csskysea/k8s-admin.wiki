@@ -1,3 +1,10 @@
+### docker registry 存在的已知问题
+
+- 清理完镜像后再push相同tag的镜像无法真正的成功push（可以换个干净的节点pull验证），必须要重启registry服务。
+- docker registry在做清理的时候，如果此时push镜像，这些新push的镜像有被清理的风险.
+
+
+
 ### docker engine 回收磁盘空间
 
 
