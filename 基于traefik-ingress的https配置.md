@@ -94,11 +94,15 @@ spec:
         - --api
         - --kubernetes
         - --logLevel=INFO
-        # 下面三行主要是为解决bad gateway 502而优化的
+        # 下面几行主要是为解决bad gateway 502 还有500而优化的
         - --maxidleconnsperhost=-1
         - --retry.attempts=10
         - --idletimeout=180s
         - --accesslog.filepath=/log/access.log
+        - --traefiklog.filepath=/log/traefik.log
+        - --forwardingtimeouts.responseheadertimeout=60s
+        - --respondingtimeouts.idletimeout=180s
+
         - --configfile=/opt/k8s/conf/traefik-conf-https.toml
         image: registry.tengwu.inhuawei.com:5000/ias/traefik:v1.7
         imagePullPolicy: IfNotPresent
