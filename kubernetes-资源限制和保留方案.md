@@ -19,3 +19,5 @@ Reference:
 
 ### 关于资源限制，QOS解释的非常到位的博客
 https://www.cnblogs.com/sunsky303/p/12626608.html
+https://bbs.huaweicloud.com/forum/thread-114843-1-1.html
+https://www.huaweicloud.com/articles/17797b7b2f7241dd5bd1846da29a086e.html
